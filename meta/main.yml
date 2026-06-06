@@ -1,6 +1,5 @@
 ---
 galaxy_info:
-  namespace: ingmarraw
   role_name: docker
   author: IngmarRaw
   description: Installs Docker Engine on Ubuntu using the official Docker apt repository.
