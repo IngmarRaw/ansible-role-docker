@@ -1,0 +1,23 @@
+---
+galaxy_info:
+  namespace: ingmarraw
+  role_name: docker
+  author: IngmarRaw
+  description: Installs Docker Engine on Ubuntu using the official Docker apt repository.
+  company: Windesheim
+  license: MIT
+  min_ansible_version: "2.14"
+
+  platforms:
+    - name: Ubuntu
+      versions:
+        - jammy
+        - noble
+
+  galaxy_tags:
+    - docker
+    - ubuntu
+    - cicd
+    - hybridcloud
+
+dependencies: []
